@@ -2,4 +2,5 @@ Feel free to add more libraries to this list.
 
 - [Most](https://github.com/cujojs/most#interoperability) — Ultra-high performance monadic streams for reactive programming
 - [Kefir](https://rpominov.github.io/kefir/#static-land) — Reactive Programming library for JavaScript
-- [fun-task](https://github.com/rpominov/fun-task#specifications-compatibility) — Abstraction similar to Promises for managing asynchronous code in JS 
+- [fun-task](https://github.com/rpominov/fun-task#specifications-compatibility) — Abstraction similar to Promises for managing asynchronous code in JS
+- [flow-static-land](https://github.com/gcanti/flow-static-land) — Implementation of common algebraic types in JavaScript + Flow
