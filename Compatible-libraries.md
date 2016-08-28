@@ -5,3 +5,4 @@ Feel free to add more libraries to this list.
 - [fun-task](https://github.com/rpominov/fun-task#specifications-compatibility) — Abstraction similar to Promises for managing asynchronous code in JS
 - [flow-static-land](https://github.com/gcanti/flow-static-land) — Implementation of common algebraic types in JavaScript + Flow
 - [ziparray](https://github.com/joneshf/ziparray) — Provides an alternative Apply implementation for arrays
+- [church-these](https://github.com/rjmk/church-these) — Implementation of the These datatype using only functions
