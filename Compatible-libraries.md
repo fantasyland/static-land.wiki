@@ -7,3 +7,4 @@ Feel free to add more libraries to this list.
 - [ziparray](https://github.com/joneshf/ziparray) — Provides an alternative Apply implementation for arrays
 - [church-these](https://github.com/rjmk/church-these) — Implementation of the These datatype using only functions
 - [static-land-pull-stream](https://github.com/rjmk/static-land-pull-stream) — Provides some algebraic definitions for [pull streams](https://github.com/pull-stream/pull-stream)
+- [Fluture](https://github.com/Avaq/Fluture) — High performance monadic alternative to Promises
