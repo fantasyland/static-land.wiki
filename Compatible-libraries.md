@@ -9,3 +9,4 @@ Feel free to add more libraries to this list.
 - [static-land-pull-stream](https://github.com/rjmk/static-land-pull-stream) — Provides some algebraic definitions for [pull streams](https://github.com/pull-stream/pull-stream)
 - [Fluture](https://github.com/Avaq/Fluture) — High performance monadic alternative to Promises
 - [partial.lenses](https://github.com/calmm-js/partial.lenses) — Partial lenses, isomorphisms and traversals for manipulating JSON and more
+- [imlazy](https://github.com/benji6/imlazy) — Functional programming with lazy immutable iterables
