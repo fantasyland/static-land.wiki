@@ -10,3 +10,4 @@ Feel free to add more libraries to this list.
 - [Fluture](https://github.com/Avaq/Fluture) — High performance monadic alternative to Promises
 - [partial.lenses](https://github.com/calmm-js/partial.lenses) — Partial lenses is a comprehensive, high-performance optics library for JavaScript
 - [imlazy](https://github.com/benji6/imlazy) — Functional programming with lazy immutable iterables
+- [fantasy-to-static](https://github.com/rpominov/fantasy-to-static) — A helper that generates a static-land module from a fantasy-land type
