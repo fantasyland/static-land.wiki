@@ -12,4 +12,4 @@ Feel free to add more libraries to this list.
 - [imlazy](https://github.com/benji6/imlazy) — Functional programming with lazy immutable iterables
 - [fantasy-to-static](https://github.com/rpominov/fantasy-to-static) — A helper that generates a static-land module from a fantasy-land type
 - [Funland](https://funland-js.org) follows the `static-land` specification to deliver types and laws for [TypeScript](https://www.typescriptlang.org/) and [Flow](https://flow.org/)
-- [Funfix](https://funfix.org/) makes use of `funland` to deliver standard data types for functional programming (e.g. the most advanced `IO` implementation for JS, among others), compatible with `static-land` and `Fantasy-Land` since 7.x
+- [Funfix](https://funfix.org/) delivers standard data types for FP, compatible with `static-land` and `Fantasy-Land` since 7.x
