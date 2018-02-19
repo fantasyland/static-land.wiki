@@ -11,5 +11,5 @@ Feel free to add more libraries to this list.
 - [partial.lenses](https://github.com/calmm-js/partial.lenses) — Partial lenses is a comprehensive, high-performance optics library for JavaScript
 - [imlazy](https://github.com/benji6/imlazy) — Functional programming with lazy immutable iterables
 - [fantasy-to-static](https://github.com/rpominov/fantasy-to-static) — A helper that generates a static-land module from a fantasy-land type
-- [Funland](https://funland-js.org) follows the `static-land` specification to deliver types and laws for [TypeScript](https://www.typescriptlang.org/) and [Flow](https://flow.org/)
+- [Funland](https://funland-js.org) follows the `static-land` specification to deliver types and laws for TypeScript and Flow
 - [Funfix](https://funfix.org/) delivers standard data types for FP, compatible with `static-land` and `Fantasy-Land` since 7.x
