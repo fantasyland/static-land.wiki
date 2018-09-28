@@ -13,3 +13,4 @@ Feel free to add more libraries to this list.
 - [fantasy-to-static](https://github.com/rpominov/fantasy-to-static) — A helper that generates a static-land module from a fantasy-land type
 - [Funland](https://funland-js.org) follows the `static-land` specification to deliver types and laws for TypeScript and Flow
 - [Funfix](https://funfix.org/) delivers standard data types for FP, compatible with `static-land` and `Fantasy-Land` since 7.x
+- [Freer](https://github.com/calmm-js/freer) aims to provide a Free monad with composable effect handlers, an à la carte menu of effect handlers, and an embedding of effects into the `async-await` notation of JavaScript
