@@ -16,3 +16,4 @@ Feel free to add more libraries to this list.
 - [Funfix](https://funfix.org/) delivers standard data types for FP, compatible with `static-land` and `Fantasy-Land` since 7.x
 - [hkts](https://deno.land/x/hkts) Implementation of static-land type classes and a collection of common adts built in TypeScript for Deno.
 - [Freer](https://github.com/calmm-js/freer) aims to provide a Free monad with composable effect handlers, an à la carte menu of effect handlers, and an embedding of effects into the `async-await` notation of JavaScript
+- [fun-fp-js](https://github.com/loveqoo/fun-fp-js) — Zero-dependency Static Land implementation in a single file: 157 registered instances, optics, Free monad, monad transformers; ES2018, runs in Node, browsers and Google Apps Script
